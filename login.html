@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - EcoCycle</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="preloader"><div class="loader"></div></div>
+
+<!-- Simple Nav for Auth Pages -->
+<nav class="navbar navbar-expand-lg fixed-top bg-transparent">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="img/logo.webp" alt="EcoCycle" height="40"></a>
+    <div class="ms-auto">
+      <a href="signup.html" class="btn btn-primary-custom btn-custom btn-sm"><i class="fas fa-user-plus me-1"></i> Sign Up</a>
+    </div>
+  </div>
+</nav>
+
+<section class="auth-section">
+  <div class="auth-shape"></div>
+  <div class="auth-shape"></div>
+  <div class="auth-card">
+    <div class="auth-logo"><i class="fas fa-recycle"></i></div>
+    <h3>Welcome Back</h3>
+    <p class="sub-text">Login to access your dashboard</p>
+
+    <div class="mb-3">
+      <label class="fw-600 mb-2 small">Select Your Role</label>
+      <div class="role-selector">
+        <div class="role-card" data-role="user">
+          <div class="role-icon green"><i class="fas fa-user"></i></div>
+          <h6>Resident</h6>
+          <small>Home User</small>
+        </div>
+        <div class="role-card" data-role="collector">
+          <div class="role-icon orange"><i class="fas fa-truck"></i></div>
+          <h6>Collector</h6>
+          <small>Staff</small>
+        </div>
+        <div class="role-card" data-role="admin">
+          <div class="role-icon purple"><i class="fas fa-shield-alt"></i></div>
+          <h6>Admin</h6>
+          <small>Manager</small>
+        </div>
+      </div>
+      <input type="hidden" id="selectedRole" value="">
+    </div>
+
+    <form class="auth-form">
+      <div class="mb-3">
+        <div class="form-floating">
+          <input type="email" class="form-control" id="loginEmail" placeholder="email" required>
+          <label for="loginEmail"><i class="far fa-envelope me-2"></i>Email Address</label>
+        </div>
+      </div>
+      <div class="mb-4">
+        <div class="form-floating">
+          <input type="password" class="form-control" id="loginPassword" placeholder="password" required>
+          <label for="loginPassword"><i class="fas fa-lock me-2"></i>Password</label>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="remember">
+          <label class="form-check-label small" for="remember">Remember me</label>
+        </div>
+        <a href="#" class="text-success text-decoration-none small">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn btn-primary-custom btn-custom w-100 mb-3">
+        <i class="fas fa-sign-in-alt me-2"></i>Login
+      </button>
+      <p class="text-center small text-muted mb-0">Don't have an account? <a href="signup.html" class="text-success text-decoration-none fw-600">Sign Up</a></p>
+    </form>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

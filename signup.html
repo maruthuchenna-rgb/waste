@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - EcoCycle</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="preloader"><div class="loader"></div></div>
+
+<nav class="navbar navbar-expand-lg fixed-top bg-transparent">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="img/logo.webp" alt="EcoCycle" height="40"></a>
+    <div class="ms-auto">
+      <a href="login.html" class="btn btn-primary-custom btn-custom btn-sm"><i class="fas fa-sign-in-alt me-1"></i> Login</a>
+    </div>
+  </div>
+</nav>
+
+<section class="auth-section">
+  <div class="auth-shape"></div>
+  <div class="auth-shape"></div>
+  <div class="auth-card">
+    <div class="auth-logo"><i class="fas fa-recycle"></i></div>
+    <h3>Create Account</h3>
+    <p class="sub-text">Join the EcoCycle community today</p>
+
+    <div class="mb-3">
+      <label class="fw-600 mb-2 small">I am a...</label>
+      <div class="role-selector">
+        <div class="role-card" data-role="user">
+          <div class="role-icon green"><i class="fas fa-user"></i></div>
+          <h6>Resident</h6>
+          <small>Home User</small>
+        </div>
+        <div class="role-card" data-role="collector">
+          <div class="role-icon orange"><i class="fas fa-truck"></i></div>
+          <h6>Collector</h6>
+          <small>Staff</small>
+        </div>
+        <div class="role-card" data-role="admin">
+          <div class="role-icon purple"><i class="fas fa-shield-alt"></i></div>
+          <h6>Admin</h6>
+          <small>Manager</small>
+        </div>
+      </div>
+      <input type="hidden" id="selectedRole" value="">
+    </div>
+
+    <form class="auth-form">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="text" class="form-control" id="firstName" placeholder="First" required>
+            <label for="firstName">First Name</label>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="text" class="form-control" id="lastName" placeholder="Last" required>
+            <label for="lastName">Last Name</label>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="form-floating">
+            <input type="email" class="form-control" id="signupEmail" placeholder="email" required>
+            <label for="signupEmail"><i class="far fa-envelope me-2"></i>Email Address</label>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="password" class="form-control" id="signupPassword" placeholder="password" required>
+            <label for="signupPassword"><i class="fas fa-lock me-2"></i>Password</label>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="password" class="form-control" id="confirmPassword" placeholder="confirm" required>
+            <label for="confirmPassword"><i class="fas fa-check-circle me-2"></i>Confirm Password</label>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="agree" required>
+            <label class="form-check-label small" for="agree">I agree to the <a href="#" class="text-success">Terms of Service</a> and <a href="#" class="text-success">Privacy Policy</a></label>
+          </div>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary-custom btn-custom w-100">
+            <i class="fas fa-user-plus me-2"></i>Create Account
+          </button>
+        </div>
+        <div class="col-12">
+          <p class="text-center small text-muted mb-0">Already have an account? <a href="login.html" class="text-success text-decoration-none fw-600">Login</a></p>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
